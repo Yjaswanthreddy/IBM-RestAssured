@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-23T14:05:15 IST" name="Surefire suite" finished-at="2026-03-23T14:05:18 IST" duration-ms="2188">
+    <groups>
+      <group name="negative">
+        <method signature="GetUsersTest.invalidEndpoint()[pri:0, instance:com.example.GetUsersTest@757acd7b]" name="invalidEndpoint" class="com.example.GetUsersTest"/>
+      </group> <!-- negative -->
+      <group name="regression">
+        <method signature="GetUsersTest.getDefaultUser()[pri:0, instance:com.example.GetUsersTest@757acd7b]" name="getDefaultUser" class="com.example.GetUsersTest"/>
+        <method signature="GetUsersTest.getUserWithName()[pri:0, instance:com.example.GetUsersTest@757acd7b]" name="getUserWithName" class="com.example.GetUsersTest"/>
+        <method signature="GetUsersTest.validateResponseTime()[pri:0, instance:com.example.GetUsersTest@757acd7b]" name="validateResponseTime" class="com.example.GetUsersTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="GetUsersTest.getDefaultUser()[pri:0, instance:com.example.GetUsersTest@757acd7b]" name="getDefaultUser" class="com.example.GetUsersTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-03-23T14:05:15 IST" name="Surefire test" finished-at="2026-03-23T14:05:18 IST" duration-ms="2188">
+      <class name="com.example.GetUsersTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.GetUsersTest@757acd7b]" started-at="2026-03-23T14:05:15 IST" name="setup" finished-at="2026-03-23T14:05:16 IST" duration-ms="585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getDefaultUser()[pri:0, instance:com.example.GetUsersTest@757acd7b]" started-at="2026-03-23T14:05:16 IST" name="getDefaultUser" finished-at="2026-03-23T14:05:17 IST" duration-ms="1454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getDefaultUser -->
+        <test-method signature="getUserWithName()[pri:0, instance:com.example.GetUsersTest@757acd7b]" started-at="2026-03-23T14:05:17 IST" name="getUserWithName" finished-at="2026-03-23T14:05:17 IST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUserWithName -->
+        <test-method signature="invalidEndpoint()[pri:0, instance:com.example.GetUsersTest@757acd7b]" started-at="2026-03-23T14:05:17 IST" name="invalidEndpoint" finished-at="2026-03-23T14:05:17 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidEndpoint -->
+        <test-method signature="validateResponseTime()[pri:0, instance:com.example.GetUsersTest@757acd7b]" started-at="2026-03-23T14:05:17 IST" name="validateResponseTime" finished-at="2026-03-23T14:05:18 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateResponseTime -->
+      </class> <!-- com.example.GetUsersTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
